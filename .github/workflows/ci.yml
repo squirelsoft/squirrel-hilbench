@@ -1,0 +1,27 @@
+# Tailored CI for squirelsoft/squirrel-hilbench. Debug only; no AABs; no signing secrets.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  host:
+    name: make test (squirrelhilbench)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Host dependencies
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends build-essential pkg-config make
+      - name: make test
+        run: |
+          make -C squirrelhilbench test
