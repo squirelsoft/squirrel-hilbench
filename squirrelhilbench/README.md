@@ -1,6 +1,6 @@
 # SquirrelHILBench
 
-**Status: Scaffolded** (ISM [#80](https://github.com/squirelworks/international-squirrel-machines/issues/80))
+**Status: Scaffolded** (ISM [#80](https://github.com/international-squirrel-machines/fighter-jet/issues/4))
 
 Soft-side **fighter HIL bench UI** for International Squirrel Machines (Victor).
 Operator commands: load a mock bench profile, show actuator / inceptor / bus
@@ -9,8 +9,7 @@ and default `*-replay.csv` naming match Fighter Jet Flight Lab time-history
 exports.
 
 **Physical bench / harness SoT:**
-[`squirelworks/international-squirrel-machines`](https://github.com/squirelworks/international-squirrel-machines)
-`fighter-jet/` (interfaces for actuators, avionics-bus, sensors). Soft owns UI
+[`international-squirrel-machines/fighter-jet`](https://github.com/international-squirrel-machines/fighter-jet) (interfaces for actuators, avionics-bus, sensors). Soft owns UI
 only; see `fixtures/ism-fighter-hil/README.md`.
 
 Steve’s Flight Lab lives in `squirrelflightlab/` (ISM #79) — do not duplicate
